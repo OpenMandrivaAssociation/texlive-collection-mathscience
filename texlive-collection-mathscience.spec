@@ -1,5 +1,5 @@
 %global tl_name collection-mathscience
-%global tl_revision 79432
+%global tl_revision 79812
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
@@ -163,6 +163,7 @@ Requires:	texlive(jupynotex)
 Requires:	texlive(karnaugh)
 Requires:	texlive(karnaugh-map)
 Requires:	texlive(karnaughmap)
+Requires:	texlive(kbordermatrix)
 Requires:	texlive(keytheorems)
 Requires:	texlive(kvmap)
 Requires:	texlive(letterswitharrows)
@@ -181,6 +182,7 @@ Requires:	texlive(math-operator)
 Requires:	texlive(mathcommand)
 Requires:	texlive(mathcomp)
 Requires:	texlive(mathfixs)
+Requires:	texlive(mathformule)
 Requires:	texlive(mathlig)
 Requires:	texlive(mathpartir)
 Requires:	texlive(mathpunctspace)
@@ -223,6 +225,7 @@ Requires:	texlive(ot-tableau)
 Requires:	texlive(oubraces)
 Requires:	texlive(overarrows)
 Requires:	texlive(pascaltriangle)
+Requires:	texlive(pdfmathaccents)
 Requires:	texlive(perfectcut)
 Requires:	texlive(pfdicons)
 Requires:	texlive(physconst)
@@ -271,6 +274,7 @@ Requires:	texlive(sclang-prettifier)
 Requires:	texlive(scratchx)
 Requires:	texlive(seqcalc)
 Requires:	texlive(sesamanuel)
+Requires:	texlive(setbuilder)
 Requires:	texlive(sfg)
 Requires:	texlive(shuffle)
 Requires:	texlive(simplebnf)
