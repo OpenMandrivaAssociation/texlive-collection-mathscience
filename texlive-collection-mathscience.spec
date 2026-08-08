@@ -1,5 +1,5 @@
 %global tl_name collection-mathscience
-%global tl_revision 79812
+%global tl_revision 79877
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
@@ -244,6 +244,7 @@ Requires:	texlive(proba)
 Requires:	texlive(proof-at-the-end)
 Requires:	texlive(proofgraph)
 Requires:	texlive(prooftrees)
+Requires:	texlive(propositions)
 Requires:	texlive(pseudo)
 Requires:	texlive(pseudocode)
 Requires:	texlive(pythonhighlight)
@@ -300,6 +301,7 @@ Requires:	texlive(string-diagrams)
 Requires:	texlive(structmech)
 Requires:	texlive(struktex)
 Requires:	texlive(substances)
+Requires:	texlive(substnote)
 Requires:	texlive(subsupscripts)
 Requires:	texlive(subtext)
 Requires:	texlive(susy)
@@ -319,6 +321,7 @@ Requires:	texlive(textopo)
 Requires:	texlive(thermodynamics)
 Requires:	texlive(thmbox)
 Requires:	texlive(thmtools)
+Requires:	texlive(tikz-chemlab)
 Requires:	texlive(tiscreen)
 Requires:	texlive(tkz-interval)
 Requires:	texlive(transition-metals)
