@@ -6,7 +6,7 @@ Version:	%{tl_revision}
 Release:	1
 Summary:	Mathematics, natural sciences, computer science packages
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/collection-mathscience
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/collection-mathscience.r%{tl_revision}.tar.xz
 BuildArch:	noarch
